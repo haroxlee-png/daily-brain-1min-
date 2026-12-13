@@ -1,0 +1,26 @@
+{
+  "name": "하루 1분 두뇌 훈련",
+  "short_name": "하루 1분",
+  "description": "소중한 분께 건네는 하루 1분 두뇌 선물. 순서 기억 · 카드 짝 맞추기 · 1→25 빠른 터치로 오늘의 기억력·집중력·반응속도를 확인합니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070709",
+  "theme_color": "#070709",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
